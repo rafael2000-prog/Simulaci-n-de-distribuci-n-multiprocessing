@@ -1,0 +1,100 @@
+{
+  "descripcion": "Caso didáctico ficticio de distribución urbana en Cuenca",
+  "hora_salida": "08:00",
+  "hora_limite": "12:00",
+  "descarga_min_minutos": 10,
+  "descarga_max_minutos": 20,
+  "probabilidad_incidente": 0.1,
+  "demora_incidente_minutos": 20,
+  "costo_vehiculo_usd": 60,
+  "penalizacion_entrega_tardia_usd": 15,
+  "meta_jornadas_puntuales": 0.95,
+  "dias": 10000,
+  "semilla_base": 2026,
+  "trabajadores": 2,
+  "tamano_lote": 100,
+  "rutas": [
+    {
+      "vehiculo_id": "V1",
+      "paradas": [
+        {
+          "cliente_id": "R01",
+          "origen_id": "DEP",
+          "viaje_min_minutos": 15,
+          "viaje_max_minutos": 25
+        },
+        {
+          "cliente_id": "R02",
+          "origen_id": "R01",
+          "viaje_min_minutos": 10,
+          "viaje_max_minutos": 20
+        },
+        {
+          "cliente_id": "R03",
+          "origen_id": "R02",
+          "viaje_min_minutos": 15,
+          "viaje_max_minutos": 25
+        },
+        {
+          "cliente_id": "R04",
+          "origen_id": "R03",
+          "viaje_min_minutos": 10,
+          "viaje_max_minutos": 20
+        },
+        {
+          "cliente_id": "R05",
+          "origen_id": "R04",
+          "viaje_min_minutos": 15,
+          "viaje_max_minutos": 25
+        },
+        {
+          "cliente_id": "R06",
+          "origen_id": "R05",
+          "viaje_min_minutos": 10,
+          "viaje_max_minutos": 20
+        }
+      ]
+    },
+    {
+      "vehiculo_id": "V2",
+      "paradas": [
+        {
+          "cliente_id": "R07",
+          "origen_id": "DEP",
+          "viaje_min_minutos": 20,
+          "viaje_max_minutos": 30
+        },
+        {
+          "cliente_id": "R08",
+          "origen_id": "R07",
+          "viaje_min_minutos": 15,
+          "viaje_max_minutos": 25
+        },
+        {
+          "cliente_id": "R09",
+          "origen_id": "R08",
+          "viaje_min_minutos": 10,
+          "viaje_max_minutos": 20
+        },
+        {
+          "cliente_id": "R10",
+          "origen_id": "R09",
+          "viaje_min_minutos": 15,
+          "viaje_max_minutos": 25
+        },
+        {
+          "cliente_id": "R11",
+          "origen_id": "R10",
+          "viaje_min_minutos": 10,
+          "viaje_max_minutos": 20
+        },
+        {
+          "cliente_id": "R12",
+          "origen_id": "R11",
+          "viaje_min_minutos": 15,
+          "viaje_max_minutos": 25
+        }
+      ]
+    }
+  ]
+}
