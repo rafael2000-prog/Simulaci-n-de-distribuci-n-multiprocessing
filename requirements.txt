@@ -1,0 +1,15 @@
+# Dependencias del proyecto — Simulación de distribución urbana mediante multiprocessing
+#
+# La aplicación principal (simulación, multiprocessing, GUI Tkinter y pruebas
+# automatizadas) utiliza únicamente la biblioteca estándar de Python (>= 3.10).
+#
+# Entorno verificado de ejecución:
+#   - Python: 3.14.10
+#   - Tkinter / Tcl-Tk: 8.6
+#   - Método de inicio multiprocessing: spawn
+#
+# No se requieren paquetes externos para ejecutar `python3 main.py` ni `unittest`.
+#
+# Dependencias opcionales (solo si se regeneran gráficas o activos visuales):
+# matplotlib==3.11.2
+# pillow==13.0.0
